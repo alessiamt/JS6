@@ -3,3 +3,9 @@
 .sfondo {
     background-image: url(../images/stelle.jpg);
 }
+.trasparenza {
+    background-color: rgba(0, 0, 0, 0.2);
+}
+.colore {
+    background-color: gray;
+}

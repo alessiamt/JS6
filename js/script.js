@@ -38,3 +38,38 @@ function rivelaPass() {
         icona.classList.add("bi-eye-slash");
     }
 }
+
+function rivelaSchermo() {
+    document.getElementById("overlay").classList.add("d-none")
+}
+
+function apriSchermo(){
+    document.getElementById("overlay").classList.remove("d-none");
+}
+
+function aggiungi(){
+    let user = document.getElementById("nuovoNome").value;
+    let pass = document.getElementById("nuovaPassword").value;
+    let err = document.getElementById("esistente");
+
+    if(!utenti.includes(user) && user !== ""){
+        if(pass.length >= 6){
+            utenti.push(user);
+            password.push(pass);
+            err.classList.remove("d-none");
+            err.innerHTML = "Registrazione avvenuta con successo";
+            err.classList.add("alert-success");
+            err.classList.remove("alert-danger");
+        } else {
+            err.classList.remove("d-none");
+            err.innerHTML = "Password più corta di 6 caratteri";
+            err.classList.add("alert-danger");
+            err.classList.remove("alert-success");
+        }
+    } else {
+        err.classList.remove("d-none");
+        err.innerHTML = "Utente già esistente o non valido";
+        err.classList.add("alert-danger");
+        err.classList.remove("alert-success");
+    }
+}

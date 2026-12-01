@@ -15,7 +15,7 @@
         </div>
         <div class="col-md-5 col-sm-6">
             <h1>Login</h1>
-            <p>Don't have an account? <a href="">Create your account </a>, takes a few minutes.</p>
+            <p>Don't have an account? <a href="#" onclick="apriSchermo()">Create your account </a>, takes a few minutes.</p>
             <div class="alert d-none" role="alert" id="errore">
             </div>
             <p>Username</p>
@@ -30,6 +30,19 @@
                 </button>
             </form>
             <button type="button" class="btn btn-primary my-4" onclick="verifica()">Login</button>
+        </div>
+    </div>
+    <div id="overlay" class="position-fixed top-0 start-0 w-100 h-100 d-none d-flex align-items-center z-3 trasparenza">
+        <div class="w-100 py-5 text-center text-dark colore">
+            <button type="button" class="btn-close mb-2" aria-label="Close" onclick="rivelaSchermo()"></button>
+            <h2 class="fw-normal">Sign up</h2>
+            <p class="mb-4 fw-bold" style="font-size: 0.9rem;">Please fill in this form to create an account.</p>
+            <form class="d-flex justify-content-center align-items-center gap-2 flex-wrap px-3">
+                    <input type="text" id="nuovoNome" class="form-control rounded-0" style="max-width: 220px;" placeholder="New Username">
+                    <input type="password" id="nuovaPassword" class="form-control rounded-0" style="max-width: 220px;" placeholder="Password">
+                    <button type="button" class="btn btn-dark rounded-0 px-4" onclick="aggiungi()">Sign up</button>
+            </form>
+            <div class="alert d-none my-2" role="alert" id="esistente"></div>
         </div>
     </div>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
